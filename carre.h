@@ -20,4 +20,16 @@ public:
 	// Méthode qui affiche les caractéristiques du carré 
 	void Afficher();
 
+	// Méthode qui retourne sx
+	void Getsx();
+
+	// Méthode qui retourne sy
+	void Getsy();
+
+	// Méthode qui retourne le coté 
+	void GetCote();
+
+
+
+
 };

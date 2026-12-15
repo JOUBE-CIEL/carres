@@ -11,6 +11,10 @@ int main() {
 	carre.Setsy(20);
 	carre.Setcote(5);
 	carre.Afficher();
+	carre.Getsx();
+	carre.Getsy();
+	carre.GetCote();
+
 };
 
 void CCarre::Setsx(int sx1) {
@@ -26,8 +30,19 @@ void CCarre::Setcote(int cote1) {
 }
 
 void CCarre::Afficher() {
-	cout << "sx : " << sx << "\n" << "sy : " << sy << "\n" << "cote : " << cote;
+	cout << "sx : " << sx << "\n" << "sy : " << sy << "\n" << "cote : " << cote << "\n";
 }
 
+void CCarre::Getsx() {
+	cout << sx << "\n";
+}
+
+void CCarre::Getsy() {
+	cout << sy << "\n";
+}
+
+void CCarre::GetCote() {
+	cout << cote << "\n";
+}
 
 
