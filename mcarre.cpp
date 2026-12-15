@@ -9,6 +9,14 @@ int main() {
 
 	CCarre carre;
 
+	CCarre TabCarre[4];
+
+	for (int i = 0; i < 3; i++) {
+		TabCarre[i].Setsx(20);
+		TabCarre[i].Setsy(40);
+		TabCarre[i].Afficher();
+	}
+
 	carre.Setsx(10);
 	carre.Setsy(20);
 	carre.Setcote(5);
