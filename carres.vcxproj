@@ -123,8 +123,10 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="carre.h.cpp" />
     <ClCompile Include="mcarre.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="carre.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

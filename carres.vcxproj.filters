@@ -18,8 +18,10 @@
     <ClCompile Include="mcarre.cpp">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
-    <ClCompile Include="carre.h.cpp">
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="carre.h">
       <Filter>Fichiers d%27en-tête</Filter>
-    </ClCompile>
+    </ClInclude>
   </ItemGroup>
 </Project>
