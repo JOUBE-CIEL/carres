@@ -5,6 +5,8 @@ using namespace std;
 
 int main() {
 
+	char statusProg = ' ';
+
 	CCarre carre;
 
 	carre.Setsx(10);
@@ -14,6 +16,17 @@ int main() {
 	carre.Getsx();
 	carre.Getsy();
 	carre.GetCote();
+
+
+	while (statusProg != 'q') {
+
+		char direction;
+		cin >> direction;
+
+		carre.Deplacer(direction, 2);
+		carre.Afficher();
+
+	}
 
 };
 
@@ -43,6 +56,22 @@ void CCarre::Getsy() {
 
 void CCarre::GetCote() {
 	cout << cote << "\n";
+}
+
+void CCarre::Deplacer(char direction, int saut) {
+	if (direction == 'n') {
+		sx = sx + saut;
+	}
+	if (direction == 's') {
+		sx = sx - saut;
+	}
+	if (direction == 'e') {
+		sy = sy + saut;
+	}
+	if (direction == 'o') {
+		sy = sy - saut;
+	}
+	
 }
 
 

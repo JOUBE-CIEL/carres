@@ -29,7 +29,6 @@ public:
 	// Méthode qui retourne le coté 
 	void GetCote();
 
-
-
-
+	// Méthode permettant de déplacer 
+	void Deplacer(char direction, int saut);
 };
